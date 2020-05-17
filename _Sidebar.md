@@ -1,4 +1,4 @@
-<h3 align="center">Index</h3>
+<h1 align="center">Index</h1>
 
 * [Home][home]
 * [REST APIs][restapis]
