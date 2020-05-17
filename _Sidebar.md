@@ -1,4 +1,3 @@
-&nbsp;
 <h3 align="center">Index</h3>
 
 * [Home][home]
