@@ -9,6 +9,8 @@
 * [REST APIs][restapis]
    * [Login](https://github.com/Pegasus8/piworker/wiki/REST-APIs#login)
    * [Tasks](https://github.com/Pegasus8/piworker/wiki/REST-APIs#tasks)
+   * [Info about elements](https://github.com/Pegasus8/piworker/wiki/REST-APIs#information-about-elements)
+   * [Statistics](https://github.com/Pegasus8/piworker/wiki/REST-APIs#statistics)
 
 [home]: https://github.com/Pegasus8/piworker/wiki/Home
 [restapis]: https://github.com/Pegasus8/piworker/wiki/REST-APIs
