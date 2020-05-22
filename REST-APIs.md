@@ -110,11 +110,63 @@ The usage of the parameter `fromWebUI=true` causes that the structure of each ta
 ## Triggers
 - URI: `/api/webui/triggers-structs`
 - Method: `GET`
-- Request body: _Not required_
+- Request body: _Not required._
 - Response body: _[Array of triggers](https://github.com/Pegasus8/piworker/blob/97df8ab8e4d15287f448a47ecd2418a4510e3eb6/core/elements/triggers/models/triggers.go#L12) (JSON). Each trigger has [this](https://github.com/Pegasus8/piworker/blob/master/core/elements/triggers/shared/model.go) structure._
 
 ## Actions
 - URI: `/api/webui/actions-structs`
 - Method: `GET`
-- Request body: _Not required_
+- Request body: _Not required._
 - Response body: _[Array of actions](https://github.com/Pegasus8/piworker/blob/97df8ab8e4d15287f448a47ecd2418a4510e3eb6/core/elements/actions/models/actions.go#L15) (JSON). Each trigger has [this](https://github.com/Pegasus8/piworker/blob/master/core/elements/actions/shared/model.go) structure._
+
+# Statistics
+- URI: `/api/info/statistics?date=<yyyy-mm-dd>&hour=<hh:mm>`
+- Method: `GET`
+- Request body: _Not required._
+- Response body:
+```javascript
+{
+   "tasksStats": [
+      {
+         "activeTasks": 1,
+         "inactiveTasks": 0,
+         "onExecutionTasks": 0,
+         "failedTasks": 0,
+         "averageExecutionTime": 0,
+         "backupLoopState": false,
+         "timestamp": "2020-05-21T23:20:16.063619157-03:00"
+      }
+   ],
+   "rpiStats": [
+      {
+         "hostStats": {
+            "bootTime": 1590020543,
+            "uptime": 93472,
+            "temperatures": [
+               {
+                  "sensorKey": "cpu-thermal",
+                  "sensorTemperature": 35.537
+               }
+            ]
+         },
+         "cpuLoad": 13.231552162781094,
+         "storage": {
+            "total": 30242344960,
+            "free": 5116207104,
+            "used": 23848120320,
+            "usedPercent": 82.33617846841256
+         },
+         "ram": {
+            "total": 2033659904,
+            "available": 1297076224,
+            "used": 593850368
+         },
+         "timestamp": "2020-05-21T23:20:16.025242213-03:00"
+      }
+   ]
+}
+```
+### Some points to understand how to use this API:
+1. The parameter `hour` is optional. If you don't use it, the statistics of the day (one stat per hour) will be returned (if they exist). Otherwise, will be the statistics of the selected hour (one stat per minute).
+2. The format of the parameter `date` must be `yyyy-mm-dd`. For example: `2020-05-22`.
+3. The format of the parameter `hour` must be `hh:mm`, for example: `10:00`. Also, following the example, you can use `10:25` too, which will return the statistics between `10:25` and `11:25`.
