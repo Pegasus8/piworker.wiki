@@ -10,7 +10,7 @@ The file `configs.json`, inside the directory `./configs`, contains (and will co
       "loop-sleep(ms)": 500
    },
    "security": {
-       // NOT IMPLEMENTED YET - IPs that will be rejected if they try to make use of the WebUI or the REST APIs.
+       // IPs that will be rejected if they try to make use of the WebUI or the REST APIs.
       "denied-ips": ["192.168.5.12"],
       // NOT IMPLEMENTED YET - If the WebUI or APIs can be accessed by someone in your LAN (let's 
       // say, someone using your router).
