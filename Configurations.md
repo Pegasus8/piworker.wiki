@@ -12,7 +12,7 @@ The file `configs.json`, inside the directory `./configs`, contains (and will co
    "security": {
        // IPs that will be rejected if they try to make use of the WebUI or the REST APIs.
       "denied-ips": ["192.168.5.12"],
-      // NOT IMPLEMENTED YET - If the WebUI or APIs can be accessed by someone in your LAN (let's 
+      // If the WebUI or APIs can be accessed by someone in your LAN (let's 
       // say, someone using your router).
       // What is a LAN? https://en.wikipedia.org/wiki/Local_area_network
       "local-network-access": true
