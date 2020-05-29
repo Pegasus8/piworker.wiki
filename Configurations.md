@@ -63,8 +63,6 @@ The file `configs.json`, inside the directory `./configs`, contains (and will co
    "webui": {
        // Enable/disable the WebUI.
       "enabled": true,
-      // NOT IMPLEMENTED YET - If a password is needed to make login. It goes hand in hand with enabling the use of APIs.
-      "require-credentials": true,
       // The port by which the WebUI and the APIs are presented.
       "listening-port": "8080"
    },
