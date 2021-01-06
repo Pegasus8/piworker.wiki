@@ -1,5 +1,5 @@
 #### Note:
-To be clear, the `./piworker` means that we're running the executable (alongside the flags), so if your executable is in the directory `$HOME/MyTinnyFolder/PiWorker/` you'll need get into that directory first, running `cd $HOME/MyTinnyFolder/PiWorker/`. Maybe you are thinking, why not just run `./$HOME/MyTinnyFolder/PiWorker/piworker ...`? You should not do that because it will cause the creation of all the configuration/data files on your current directory, omitting the previous data. 
+To be clear, the `./piworker` means that we're running the executable (alongside the flags), so if your executable is in the directory `$HOME/MyTinnyFolder/PiWorker/` you'll need get into that directory first, running `cd $HOME/MyTinnyFolder/PiWorker/`. Maybe you are thinking, why not just run `./$HOME/MyTinnyFolder/PiWorker/piworker ...`? You should not do that because it will cause the creation of all the configuration/data files on your current directory ([#249](https://github.com/Pegasus8/piworker/issues/249)), omitting the previous data. 
 
 # Users Management
 Command | Description
