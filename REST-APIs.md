@@ -48,7 +48,7 @@ These are all the REST APIs provided by PiWorker and therefore used on the [WebU
              }
          ],
          "chained": false, // If the argument is chained with the result of the previous action (only valid if there are more than one action and if the action's order is not 0).
-         "argumentToReplaceByCR": "", // The ID of the argument which will receive the result of the previous action (must be of the same time).
+         "argumentToReplaceByCR": "", // The ID of the argument which will receive the result of the previous action (must be of the same type).
          "order": 0, // Order of the action. They're executed on ascending order.
       }
    ]
