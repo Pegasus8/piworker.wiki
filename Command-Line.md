@@ -4,8 +4,8 @@ To be clear, the `./piworker` means that we're running the executable (alongside
 # Users Management
 Command | Description
 --- | ---
-```./piworker --new-user --username Martin --password Hello1234 -admin``` | Create a new user. The flag `-admin` can be omitted if you don't want to give him administrator rights.
-```./piworker --change-password --username Martin --new-password MyNewPassword5678``` | Change the password of an existent user.
+```./piworker --new-user --username <user> --password <password> -admin``` | Create a new user. The flag `-admin` can be omitted if you don't want to give him administrator rights.
+```./piworker --change-password --username <user> --new-password <new-password>``` | Change the password of an existent user.
 
 _TO-DO ([#112](https://github.com/Pegasus8/piworker/issues/112))_
 
